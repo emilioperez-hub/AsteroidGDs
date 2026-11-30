@@ -19,4 +19,3 @@ func take_dmg() -> void:
 	pass
 			
 @abstract func on_dmg_tkn() -> void
-	

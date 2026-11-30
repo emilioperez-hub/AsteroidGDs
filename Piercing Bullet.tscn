@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://dqvvj7sie6oxg" path="res://icon.svg" id="1_hxft5"]
 
 [node name="PiercingBullet" type="RigidBody2D" unique_id=1749283496]
+mass = 0.001
 gravity_scale = 0.0
 contact_monitor = true
 max_contacts_reported = 1

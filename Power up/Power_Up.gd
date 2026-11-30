@@ -19,7 +19,7 @@ func handle_grab(other:CollisionObject2D)-> void:
 	if !(other is Ship):return
 	activate()
 	on_grab.emit(other as Ship)
-	GameManager.me.remove.child(self)
+	queue_free()
 	pass
 
 @abstract func activate()-> void

@@ -4,9 +4,11 @@
 [ext_resource type="Texture2D" uid="uid://dqvvj7sie6oxg" path="res://icon.svg" id="1_bp7b8"]
 
 [node name="PowerUp" type="RigidBody2D" unique_id=1210836735]
-scale = Vector2(0.48799512, 0.4604125)
+collision_layer = 4
 mass = 0.001
 gravity_scale = 0.0
+contact_monitor = true
+max_contacts_reported = 1
 script = ExtResource("1_bg7c5")
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1316920533]

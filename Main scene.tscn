@@ -6,6 +6,8 @@
 [ext_resource type="PackedScene" uid="uid://cq8i3i0shgvjj" path="res://Asteroid.tscn" id="4_yui23"]
 [ext_resource type="Script" uid="uid://c3ldpypptwr6l" path="res://UpdateUI.gd" id="5_yui23"]
 [ext_resource type="PackedScene" uid="uid://c2jq0cs8pe5yh" path="res://Power up/Power_Up.tscn" id="6_ec7p0"]
+[ext_resource type="PackedScene" uid="uid://c0kpxk22utkf0" path="res://Piercing Bullet.tscn" id="6_g5itn"]
+[ext_resource type="PackedScene" uid="uid://dhy7cwe50334r" path="res://Bullet.tscn" id="8_6qry5"]
 
 [node name="Main" type="Node2D" unique_id=1755241548]
 script = ExtResource("1_tphip")
@@ -80,7 +82,9 @@ text = "Victory"
 editable = false
 
 [node name="PowerUp" parent="." unique_id=1210836735 instance=ExtResource("6_ec7p0")]
-position = Vector2(640, 466)
+position = Vector2(618, 324)
+p_bullet_scene = ExtResource("6_g5itn")
 
 [node name="Nave" parent="." unique_id=1497988948 instance=ExtResource("2_7qccc")]
 position = Vector2(551, 323)
+bullet = ExtResource("8_6qry5")

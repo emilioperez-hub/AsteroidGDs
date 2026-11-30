@@ -44,15 +44,10 @@ func _physics_process(delta: float) -> void:
 
 func _take_dmg() -> void:
 	if iFrames > 0: return
-	despawn()
+	respawn()
 	if hitPoints == 0:
 		print_debug("Ship Destroyed")
 		queue_free()
-	
-	pass
-	
-func despawn() -> void:
-	get_parent().remove_child(self)
 	pass
 
 func respawn() -> void:
