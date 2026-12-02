@@ -1,21 +1,22 @@
-78098b89c88a74ebe8c20117b8754620
-::res://::1796060488
-Asteroid.tscn::PackedScene::5964523529284525615::1796060341::0::1::::<><><>0<>0<><>::uid://ba8bguht4tnk5::::res://normal_asteroid.gd<>uid://dqvvj7sie6oxg::::res://icon.svg
-A_Asteroid.gd::GDScript::8859814765828929524::1796060341::0::1::::A_Asteroid<>RigidBody2D<><>1<>0<><>::
-A_Bullet.gd::GDScript::5873644917247207304::1796060341::0::1::::ABullet<>RigidBody2D<><>1<>0<><>::
-bullet.gd::GDScript::8735766785348874483::1796060341::0::1::::Bullet<>ABullet<><>0<>0<><>::
-Bullet.tscn::PackedScene::7702076701089826955::1796060341::0::1::::<><><>0<>0<><>::uid://dwpw2j4c86adf::::res://bullet.gd<>uid://dqvvj7sie6oxg::::res://icon.svg
-GameManager.gd::GDScript::8663032356388876866::1796060341::0::1::::GameManager<>Node2D<><>0<>0<><>::
-hard_asteroid.gd::GDScript::4914887314372400625::1796060341::0::1::::<>A_Asteroid<><>0<>0<><>::
-icon.svg::CompressedTexture2D::8326928320040064644::1796060341::1796060488::1::::<><><>0<>0<>7cc2a911cc350909876a37b9fa2a760a<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
-Main scene.tscn::PackedScene::4054098139375467003::1796060341::0::1::::<><><>0<>0<><>::uid://dvoo43cpflwr7::::res://GameManager.gd<>uid://b5655r4gpcoj1::::res://Ship.tscn<>uid://cca2qgiprep6h::::res://hard_asteroid.gd<>uid://cq8i3i0shgvjj::::res://Asteroid.tscn<>uid://c3ldpypptwr6l::::res://UpdateUI.gd<>uid://c2jq0cs8pe5yh::::res://Power up/Power_Up.tscn
-normal_asteroid.gd::GDScript::2454617643516692270::1796060341::0::1::::NormalAsteroid<>A_Asteroid<><>0<>0<><>::
-Piercing Bullet.tscn::PackedScene::6549158632226381411::1796060341::0::1::::<><><>0<>0<><>::uid://b3pdgejyqyvik::::res://piercing_bullet.gd<>uid://dqvvj7sie6oxg::::res://icon.svg
-piercing_bullet.gd::GDScript::4382867062720072942::1796060341::0::1::::PiercingBullet<>ABullet<><>0<>0<><>::
-Ship.gd::GDScript::6133738731480506355::1796060341::0::1::::Ship<>RigidBody2D<><>0<>0<><>::
-Ship.tscn::PackedScene::4557957724799099652::1796060341::0::1::::<><><>0<>0<><>::uid://dqvvj7sie6oxg::::res://icon.svg<>uid://ctnh1ss40felv::::res://Ship.gd<>uid://c0kpxk22utkf0::::res://Piercing Bullet.tscn
-UpdateUI.gd::GDScript::6761047366872916077::1796060341::0::1::::<>Node<><>0<>0<><>::
-::res://Power up/::1796060341
-piercingBulletPU.gd::GDScript::5520703454074005458::1796060341::0::1::::PiercingBulletPU<>APowerUp<><>0<>0<><>::
-Power_Up.gd::GDScript::1333335950949606454::1796060341::0::1::::APowerUp<>RigidBody2D<><>1<>0<><>::
-Power_Up.tscn::PackedScene::6687535796504286815::1796060341::0::1::::<><><>0<>0<><>::uid://ckwjgdjma8vje::::res://Power up/piercingBulletPU.gd<>uid://dqvvj7sie6oxg::::res://icon.svg
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1796174863
+421704__bolkmar__sfx-laser-shoot-02.wav::AudioStreamWAV::8172396185102592346::1796174863::1796174863::1::::<><><>0<>0<>6244aae8d3357b808e5391095f7bbaf7<>res://.godot/imported/421704__bolkmar__sfx-laser-shoot-02.wav-b40def42a91b8f03bd4f95aa69847133.sample::
+Asteroid.tscn::PackedScene::5964523529284525615::1796174024::0::1::::<><><>0<>0<><>::uid://ba8bguht4tnk5::::res://normal_asteroid.gd<>uid://dqvvj7sie6oxg::::res://icon.svg
+A_Asteroid.gd::GDScript::8859814765828929524::1796174244::0::1::::A_Asteroid<>RigidBody2D<><>1<>0<><>::
+A_Bullet.gd::GDScript::5873644917247207304::1796174474::0::1::::ABullet<>RigidBody2D<><>1<>0<><>::
+bullet.gd::GDScript::8735766785348874483::1796174024::0::1::::Bullet<>ABullet<><>0<>0<><>::
+Bullet.tscn::PackedScene::7702076701089826955::1796174474::0::1::::<><><>0<>0<><>::uid://dwpw2j4c86adf::::res://bullet.gd<>uid://dqvvj7sie6oxg::::res://icon.svg
+GameManager.gd::GDScript::8663032356388876866::1796174024::0::1::::GameManager<>Node2D<><>0<>0<><>::
+hard_asteroid.gd::GDScript::4914887314372400625::1796174024::0::1::::<>A_Asteroid<><>0<>0<><>::
+icon.svg::CompressedTexture2D::8326928320040064644::1796174024::1796174133::1::::<><><>0<>0<>7cc2a911cc350909876a37b9fa2a760a<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+Main scene.tscn::PackedScene::4054098139375467003::1796174024::0::1::::<><><>0<>0<><>::uid://dvoo43cpflwr7::::res://GameManager.gd<>uid://b5655r4gpcoj1::::res://Ship.tscn<>uid://cca2qgiprep6h::::res://hard_asteroid.gd<>uid://cq8i3i0shgvjj::::res://Asteroid.tscn<>uid://c3ldpypptwr6l::::res://UpdateUI.gd<>uid://c2jq0cs8pe5yh::::res://Power up/Power_Up.tscn<>uid://c0kpxk22utkf0::::res://Piercing Bullet.tscn<>uid://dhy7cwe50334r::::res://Bullet.tscn
+normal_asteroid.gd::GDScript::2454617643516692270::1796174024::0::1::::NormalAsteroid<>A_Asteroid<><>0<>0<><>::
+Piercing Bullet.tscn::PackedScene::6549158632226381411::1796174024::0::1::::<><><>0<>0<><>::uid://b3pdgejyqyvik::::res://piercing_bullet.gd<>uid://dqvvj7sie6oxg::::res://icon.svg
+piercing_bullet.gd::GDScript::4382867062720072942::1796174024::0::1::::PiercingBullet<>ABullet<><>0<>0<><>::
+Ship.gd::GDScript::6133738731480506355::1796174024::0::1::::Ship<>RigidBody2D<><>0<>0<><>::
+Ship.tscn::PackedScene::4557957724799099652::1796174024::0::1::::<><><>0<>0<><>::uid://dqvvj7sie6oxg::::res://icon.svg<>uid://ctnh1ss40felv::::res://Ship.gd<>uid://c0kpxk22utkf0::::res://Piercing Bullet.tscn
+UpdateUI.gd::GDScript::6761047366872916077::1796174024::0::1::::<>Node<><>0<>0<><>::
+::res://Power up/::1796174024
+piercingBulletPU.gd::GDScript::5520703454074005458::1796174024::0::1::::PiercingBulletPU<>APowerUp<><>0<>0<><>::
+Power_Up.gd::GDScript::1333335950949606454::1796174024::0::1::::APowerUp<>RigidBody2D<><>1<>0<><>::
+Power_Up.tscn::PackedScene::6687535796504286815::1796174024::0::1::::<><><>0<>0<><>::uid://ckwjgdjma8vje::::res://Power up/piercingBulletPU.gd<>uid://dqvvj7sie6oxg::::res://icon.svg

@@ -8,7 +8,7 @@ class_name Ship extends RigidBody2D
 @export var bullet: PackedScene
 
 @onready var sprite_visual: Sprite2D = $Sprite2D
-@onready var pivot: Node2D = $Sprite2D
+@onready var pivot : Node2D = $Sprite2D
 
 var initPos = Vector2.ZERO
 var iFrames = 0
@@ -18,6 +18,14 @@ func _ready() -> void:
 	initPos = global_position
 	scene = get_parent()
 	pass 
+
+func _integrate_forces(state: PhysicsDirectBodyState2D) -> void:
+	var transforms := state.transform
+	var mouse_direction := get_global_mouse_position() - transforms.origin
+	transforms=Transform2D ( mouse_direction.angle() + PI /2, transforms.origin)
+	state.transform = transforms
+	state.angular_velocity = 0
+	pass
 
 func _physics_process(delta: float) -> void:
 	if global_position.x >= 1152 - 28:

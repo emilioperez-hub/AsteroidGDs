@@ -3,10 +3,15 @@
 @export_subgroup("Bullet Base")
 @export_range(0,5) var life_time : float = 1.5
 @export_range(500,1000) var speed : float = 650
+var _audio_player : AudioStreamPlayer2D
 func _ready() -> void:
 	body_entered.connect(handle_asteroid_damage)
 	contact_monitor = true
 	max_contacts_reported = 1
+	for child in get_children():
+		if child is AudioStreamPlayer2D:
+			_audio_player = child
+	_audio_player.play()
 	pass
 # Called when the node enters the scene tree for the first time.
 
