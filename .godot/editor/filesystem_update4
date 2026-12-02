@@ -4,3 +4,5 @@ res://A_Bullet.gd
 res://Ship.gd
 res://Main scene.tscn
 res://Ship.tscn
+res://Nuke_PowerUp.gd
+res://Nuke_PowerUp.tscn
