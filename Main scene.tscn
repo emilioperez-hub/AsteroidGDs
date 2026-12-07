@@ -1,4 +1,4 @@
-[gd_scene load_steps=9 format=3 uid="uid://bx03n0cta7hwt"]
+[gd_scene format=3 uid="uid://bx03n0cta7hwt"]
 
 [ext_resource type="Script" uid="uid://dvoo43cpflwr7" path="res://GameManager.gd" id="1_tphip"]
 [ext_resource type="PackedScene" uid="uid://b5655r4gpcoj1" path="res://Ship.tscn" id="2_7qccc"]
@@ -8,181 +8,233 @@
 [ext_resource type="PackedScene" uid="uid://c2jq0cs8pe5yh" path="res://Power up/Power_Up.tscn" id="6_ec7p0"]
 [ext_resource type="PackedScene" uid="uid://c0kpxk22utkf0" path="res://Piercing Bullet.tscn" id="6_g5itn"]
 [ext_resource type="PackedScene" uid="uid://dhy7cwe50334r" path="res://Bullet.tscn" id="8_6qry5"]
+[ext_resource type="PackedScene" uid="uid://duxv6u76l2xf6" path="res://Nuke_PowerUp.tscn" id="9_682av"]
 
-[node name="Main" type="Node2D"]
+[node name="Main" type="Node2D" unique_id=1382504903]
 script = ExtResource("1_tphip")
 
-[node name="Asteroid" parent="." instance=ExtResource("4_yui23")]
+[node name="Asteroid" parent="." unique_id=133546945 instance=ExtResource("4_yui23")]
 position = Vector2(1511, 79)
 mass = 1000.0
 gravity_scale = 0.0
 
-[node name="Asteroid25" parent="." instance=ExtResource("4_yui23")]
+[node name="Asteroid25" parent="." unique_id=52295559 instance=ExtResource("4_yui23")]
 position = Vector2(1420, 270)
 mass = 1000.0
 gravity_scale = 0.0
 
-[node name="Asteroid2" parent="." instance=ExtResource("4_yui23")]
+[node name="Asteroid2" parent="." unique_id=898152043 instance=ExtResource("4_yui23")]
 position = Vector2(-224, 328)
 mass = 1000.0
 gravity_scale = 0.0
 
-[node name="Asteroid3" parent="." instance=ExtResource("4_yui23")]
+[node name="Asteroid3" parent="." unique_id=251446535 instance=ExtResource("4_yui23")]
 position = Vector2(826, 762)
 mass = 1000.0
 gravity_scale = 0.0
 
-[node name="Asteroid4" parent="." instance=ExtResource("4_yui23")]
+[node name="Asteroid4" parent="." unique_id=478637998 instance=ExtResource("4_yui23")]
 position = Vector2(256, -335)
 mass = 1000.0
 gravity_scale = 0.0
 script = ExtResource("4_ec7p0")
+reward = null
+min_speed = null
+max_speed = null
 
-[node name="Asteroid20" parent="." instance=ExtResource("4_yui23")]
+[node name="Asteroid20" parent="." unique_id=1550072057 instance=ExtResource("4_yui23")]
 position = Vector2(372, -118)
 mass = 1000.0
 gravity_scale = 0.0
 script = ExtResource("4_ec7p0")
+reward = null
+min_speed = null
+max_speed = null
 
-[node name="Asteroid15" parent="." instance=ExtResource("4_yui23")]
+[node name="Asteroid15" parent="." unique_id=638879661 instance=ExtResource("4_yui23")]
 position = Vector2(-111, -81)
 mass = 1000.0
 gravity_scale = 0.0
 script = ExtResource("4_ec7p0")
+reward = null
+min_speed = null
+max_speed = null
 
-[node name="Asteroid5" parent="." instance=ExtResource("4_yui23")]
+[node name="Asteroid5" parent="." unique_id=726040851 instance=ExtResource("4_yui23")]
 position = Vector2(1037, -178)
 mass = 1000.0
 gravity_scale = 0.0
 script = ExtResource("4_ec7p0")
+reward = null
+min_speed = null
+max_speed = null
 
-[node name="Asteroid14" parent="." instance=ExtResource("4_yui23")]
+[node name="Asteroid14" parent="." unique_id=1937012394 instance=ExtResource("4_yui23")]
 position = Vector2(560, -159)
 mass = 1000.0
 gravity_scale = 0.0
 script = ExtResource("4_ec7p0")
+reward = null
+min_speed = null
+max_speed = null
 
-[node name="Asteroid28" parent="." instance=ExtResource("4_yui23")]
+[node name="Asteroid28" parent="." unique_id=2015780368 instance=ExtResource("4_yui23")]
 position = Vector2(560, -159)
 mass = 1000.0
 gravity_scale = 0.0
 script = ExtResource("4_ec7p0")
+reward = null
+min_speed = null
+max_speed = null
 
-[node name="Asteroid21" parent="." instance=ExtResource("4_yui23")]
+[node name="Asteroid21" parent="." unique_id=2121190904 instance=ExtResource("4_yui23")]
 position = Vector2(811, -105.99999)
 rotation = -0.314619
 mass = 1000.0
 gravity_scale = 0.0
 script = ExtResource("4_ec7p0")
+reward = null
+min_speed = null
+max_speed = null
 
-[node name="Asteroid6" parent="." instance=ExtResource("4_yui23")]
+[node name="Asteroid6" parent="." unique_id=1580892990 instance=ExtResource("4_yui23")]
 position = Vector2(230, 842)
 mass = 1000.0
 gravity_scale = 0.0
 script = ExtResource("4_ec7p0")
+reward = null
+min_speed = null
+max_speed = null
 
-[node name="Asteroid27" parent="." instance=ExtResource("4_yui23")]
+[node name="Asteroid27" parent="." unique_id=722697180 instance=ExtResource("4_yui23")]
 position = Vector2(346, 682)
 mass = 1000.0
 gravity_scale = 0.0
 script = ExtResource("4_ec7p0")
+reward = null
+min_speed = null
+max_speed = null
 
-[node name="Asteroid7" parent="." instance=ExtResource("4_yui23")]
+[node name="Asteroid7" parent="." unique_id=1086333467 instance=ExtResource("4_yui23")]
 position = Vector2(1287, 762)
 mass = 1000.0
 gravity_scale = 0.0
 
-[node name="Asteroid8" parent="." instance=ExtResource("4_yui23")]
+[node name="Asteroid8" parent="." unique_id=1050617935 instance=ExtResource("4_yui23")]
 position = Vector2(-282, 570)
 mass = 1000.0
 gravity_scale = 0.0
 
-[node name="Asteroid9" parent="." instance=ExtResource("4_yui23")]
+[node name="Asteroid9" parent="." unique_id=486453961 instance=ExtResource("4_yui23")]
 position = Vector2(-350, -140)
 mass = 1000.0
 gravity_scale = 0.0
 
-[node name="Asteroid10" parent="." instance=ExtResource("4_yui23")]
+[node name="Asteroid10" parent="." unique_id=2120730237 instance=ExtResource("4_yui23")]
 position = Vector2(802, -276)
 mass = 1000.0
 gravity_scale = 0.0
 script = ExtResource("4_ec7p0")
+reward = null
+min_speed = null
+max_speed = null
 
-[node name="Asteroid18" parent="." instance=ExtResource("4_yui23")]
+[node name="Asteroid18" parent="." unique_id=248799815 instance=ExtResource("4_yui23")]
 position = Vector2(1047, 860)
 mass = 1000.0
 gravity_scale = 0.0
 script = ExtResource("4_ec7p0")
+reward = null
+min_speed = null
+max_speed = null
 
-[node name="Asteroid26" parent="." instance=ExtResource("4_yui23")]
+[node name="Asteroid26" parent="." unique_id=563032221 instance=ExtResource("4_yui23")]
 position = Vector2(667, 891)
 mass = 1000.0
 gravity_scale = 0.0
 script = ExtResource("4_ec7p0")
+reward = null
+min_speed = null
+max_speed = null
 
-[node name="Asteroid16" parent="." instance=ExtResource("4_yui23")]
+[node name="Asteroid16" parent="." unique_id=153194391 instance=ExtResource("4_yui23")]
 position = Vector2(1295, -232)
 mass = 1000.0
 gravity_scale = 0.0
 script = ExtResource("4_ec7p0")
+reward = null
+min_speed = null
+max_speed = null
 
-[node name="Asteroid19" parent="." instance=ExtResource("4_yui23")]
+[node name="Asteroid19" parent="." unique_id=1996374663 instance=ExtResource("4_yui23")]
 position = Vector2(-114, 763)
 mass = 1000.0
 gravity_scale = 0.0
 script = ExtResource("4_ec7p0")
+reward = null
+min_speed = null
+max_speed = null
 
-[node name="Asteroid11" parent="." instance=ExtResource("4_yui23")]
+[node name="Asteroid11" parent="." unique_id=2075994726 instance=ExtResource("4_yui23")]
 position = Vector2(1273, 352)
 mass = 1000.0
 gravity_scale = 0.0
 
-[node name="Asteroid22" parent="." instance=ExtResource("4_yui23")]
+[node name="Asteroid22" parent="." unique_id=2084341758 instance=ExtResource("4_yui23")]
 position = Vector2(1279, 188)
 mass = 1000.0
 gravity_scale = 0.0
 
-[node name="Asteroid17" parent="." instance=ExtResource("4_yui23")]
+[node name="Asteroid17" parent="." unique_id=1416470827 instance=ExtResource("4_yui23")]
 position = Vector2(516, 731)
 mass = 1000.0
 gravity_scale = 0.0
 
-[node name="Asteroid12" parent="." instance=ExtResource("4_yui23")]
+[node name="Asteroid12" parent="." unique_id=201699538 instance=ExtResource("4_yui23")]
 position = Vector2(-303, 172)
 mass = 1000.0
 gravity_scale = 0.0
 
-[node name="Asteroid13" parent="." instance=ExtResource("4_yui23")]
+[node name="Asteroid13" parent="." unique_id=683787634 instance=ExtResource("4_yui23")]
 position = Vector2(1301, 594)
 mass = 1000.0
 gravity_scale = 0.0
 script = ExtResource("4_ec7p0")
+reward = null
+min_speed = null
+max_speed = null
 
-[node name="Asteroid24" parent="." instance=ExtResource("4_yui23")]
+[node name="Asteroid24" parent="." unique_id=2111634603 instance=ExtResource("4_yui23")]
 position = Vector2(1467, 478)
 mass = 1000.0
 gravity_scale = 0.0
 script = ExtResource("4_ec7p0")
+reward = null
+min_speed = null
+max_speed = null
 
-[node name="Asteroid23" parent="." instance=ExtResource("4_yui23")]
+[node name="Asteroid23" parent="." unique_id=781570453 instance=ExtResource("4_yui23")]
 position = Vector2(1286, 14)
 mass = 1000.0
 gravity_scale = 0.0
 script = ExtResource("4_ec7p0")
+reward = null
+min_speed = null
+max_speed = null
 
-[node name="UI" type="Node" parent="." node_paths=PackedStringArray("ScoreDisplay", "HPDisplay", "VictoryDisplay", "DefeatDisplay")]
+[node name="UI" type="Node" parent="." unique_id=981428721 node_paths=PackedStringArray("ScoreDisplay", "HPDisplay", "VictoryDisplay", "DefeatDisplay")]
 script = ExtResource("5_yui23")
 ScoreDisplay = NodePath("Score Display")
 HPDisplay = NodePath("HP Display")
 VictoryDisplay = NodePath("Victory Display")
 DefeatDisplay = NodePath("Defeat Display")
 
-[node name="Score Display" type="TextEdit" parent="UI"]
+[node name="Score Display" type="TextEdit" parent="UI" unique_id=1304842639]
 offset_right = 124.0
 offset_bottom = 32.0
 text = "Score:"
 
-[node name="HP Display" type="TextEdit" parent="UI"]
+[node name="HP Display" type="TextEdit" parent="UI" unique_id=1312548998]
 anchors_preset = -1
 anchor_top = 0.048
 anchor_right = 0.067
@@ -192,7 +244,7 @@ offset_right = -0.18400574
 offset_bottom = 0.2559967
 text = "Hp:"
 
-[node name="Defeat Display" type="TextEdit" parent="UI"]
+[node name="Defeat Display" type="TextEdit" parent="UI" unique_id=601770918]
 visible = false
 anchors_preset = -1
 anchor_top = 0.048
@@ -205,7 +257,7 @@ offset_bottom = 246.256
 text = "Defeat"
 editable = false
 
-[node name="Victory Display" type="TextEdit" parent="UI"]
+[node name="Victory Display" type="TextEdit" parent="UI" unique_id=1249387960]
 visible = false
 anchors_preset = -1
 anchor_top = 0.048
@@ -218,10 +270,13 @@ offset_bottom = 246.256
 text = "Victory"
 editable = false
 
-[node name="PowerUp" parent="." instance=ExtResource("6_ec7p0")]
+[node name="PowerUp" parent="." unique_id=512566130 instance=ExtResource("6_ec7p0")]
 position = Vector2(618, 324)
 p_bullet_scene = ExtResource("6_g5itn")
 
-[node name="Nave" parent="." instance=ExtResource("2_7qccc")]
+[node name="Nave" parent="." unique_id=793702752 instance=ExtResource("2_7qccc")]
 position = Vector2(551, 323)
 bullet = ExtResource("8_6qry5")
+
+[node name="NukePowerUp" parent="." unique_id=276994931 instance=ExtResource("9_682av")]
+position = Vector2(477, 324)

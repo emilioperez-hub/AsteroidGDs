@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://b3pdgejyqyvik" path="res://piercing_bullet.gd" id="1_cm58g"]
 [ext_resource type="Texture2D" uid="uid://dqvvj7sie6oxg" path="res://icon.svg" id="1_hxft5"]
+[ext_resource type="AudioStream" uid="uid://doo1f24sdxl7g" path="res://421704__bolkmar__sfx-laser-shoot-02.wav" id="3_n0voy"]
 
 [node name="PiercingBullet" type="RigidBody2D" unique_id=1749283496]
 mass = 0.001
@@ -17,3 +18,6 @@ texture = ExtResource("1_hxft5")
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1225763073]
 polygon = PackedVector2Array(-1, -5, 1, -5, 1, 5, -1, 5)
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=968918497]
+stream = ExtResource("3_n0voy")

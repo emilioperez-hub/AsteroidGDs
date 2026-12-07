@@ -1,16 +1,20 @@
-[gd_scene load_steps=3 format=3 uid="uid://duxv6u76l2xf6"]
+[gd_scene format=3 uid="uid://duxv6u76l2xf6"]
 
 [ext_resource type="Script" uid="uid://cm2tcyawfoddx" path="res://Nuke_PowerUp.gd" id="1_twqhx"]
 [ext_resource type="Texture2D" uid="uid://dqvvj7sie6oxg" path="res://icon.svg" id="1_u5gyw"]
 
-[node name="NukePowerUp" type="RigidBody2D"]
+[node name="NukePowerUp" type="RigidBody2D" unique_id=2084885942]
+collision_layer = 2
+gravity_scale = 0.0
+contact_monitor = true
+max_contacts_reported = 1
 script = ExtResource("1_twqhx")
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=487144179]
 position = Vector2(-2, -3.000001)
 scale = Vector2(2.4791667, 2.1015625)
 polygon = PackedVector2Array(-6.453781, -7.137545, 8.067226, -7.137545, 8.067226, 10.468401, -6.453781, 10.468401)
 
-[node name="Icon" type="Sprite2D" parent="."]
+[node name="Icon" type="Sprite2D" parent="." unique_id=1420872830]
 scale = Vector2(0.2890625, 0.2890625)
 texture = ExtResource("1_u5gyw")
